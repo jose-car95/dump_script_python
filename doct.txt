@@ -1,0 +1,4 @@
+Qué hace exactamente
+    - Recorre todo el proyecto de forma recursiva
+    - Ignora cualquier carpeta con el nombre que le pases en --exclude
+    - Genera un archivo output_content.txt con este formato:
